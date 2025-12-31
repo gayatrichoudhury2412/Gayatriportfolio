@@ -1,0 +1,59 @@
+/* BASIC STYLES */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+    color: black;
+}
+
+nav {
+    background:linear-gradient(90deg ,rgb(120, 120, 241),rgb(222, 88, 222));
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+}
+
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* HOME */
+#home {
+    background:linear-gradient(90deg ,rgb(91, 91, 239),rgb(161, 248, 161));
+    padding: 100px 30px;
+}
+
+#home img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background-color:lightgray;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
